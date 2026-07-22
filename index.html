@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>e-commerce</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css" >
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light ">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Elegant</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#footer">Contact</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Shop
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="#category1">Women</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#category2">Men</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#category3">kids</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="#" tabindex="-1" aria-disabled="true">Deals</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>   
+        <main class="container-fluid p-0">
+            <div id="hero-section">
+                <img src="https://i.pinimg.com/736x/38/0a/da/380ada7ccf947f03de124226d95b302b.jpg" alt="image">
+                <div class="hero-content">
+                    <h1 class="title">
+                        Find your <br>
+                        perfect style
+                    </h1>
+                    <p>
+                   Find trendy, high-quality clothing for every season <br>
+                   and every style.Shop our latest collection and <br>
+                    refresh your wardrobe with confidence.
+                    </p>
+                    <a href="#products"class="btn btn-primary mt-4 cta-btn">Shop now</a>
+                </div>
+            </div>
+            <div class="container-fluid d-flex  justify-content-around ">
+                <div class ="why-shop">
+                <div class="card" >
+                    <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-airplane" viewBox="0 0 16 16">
+                        <path d="M6.428 1.151C6.708.591 7.213 0 8 0s1.292.592 1.572 1.151C9.861 1.73 10 2.431 10 3v3.691l5.17 2.585a1.5 1.5 0 0 1 .83 1.342V12a.5.5 0 0 1-.582.493l-5.507-.918-.375 2.253 1.318 1.318A.5.5 0 0 1 10.5 16h-5a.5.5 0 0 1-.354-.854l1.319-1.318-.376-2.253-5.507.918A.5.5 0 0 1 0 12v-1.382a1.5 1.5 0 0 1 .83-1.342L6 6.691V3c0-.568.14-1.271.428-1.849m.894.448C7.111 2.02 7 2.569 7 3v4a.5.5 0 0 1-.276.447l-5.448 2.724a.5.5 0 0 0-.276.447v.792l5.418-.903a.5.5 0 0 1 .575.41l.5 3a.5.5 0 0 1-.14.437L6.708 15h2.586l-.647-.646a.5.5 0 0 1-.14-.436l.5-3a.5.5 0 0 1 .576-.411L15 11.41v-.792a.5.5 0 0 0-.276-.447L9.276 7.447A.5.5 0 0 1 9 7V3c0-.432-.11-.979-.322-1.401C8.458 1.159 8.213 1 8 1s-.458.158-.678.599"/>
+                    </svg>
+                    <p>FREE SHIPPING</p>
+                </div>
+                <div class="card">
+                    <svg class="icon " xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clock-history" viewBox="0 0 16 16">
+                        <path d="M8.515 1.019A7 7 0 0 0 8 1V0a8 8 0 0 1 .589.022zm2.004.45a7 7 0 0 0-.985-.299l.219-.976q.576.129 1.126.342zm1.37.71a7 7 0 0 0-.439-.27l.493-.87a8 8 0 0 1 .979.654l-.615.789a7 7 0 0 0-.418-.302zm1.834 1.79a7 7 0 0 0-.653-.796l.724-.69q.406.429.747.91zm.744 1.352a7 7 0 0 0-.214-.468l.893-.45a8 8 0 0 1 .45 1.088l-.95.313a7 7 0 0 0-.179-.483m.53 2.507a7 7 0 0 0-.1-1.025l.985-.17q.1.58.116 1.17zm-.131 1.538q.05-.254.081-.51l.993.123a8 8 0 0 1-.23 1.155l-.964-.267q.069-.247.12-.501m-.952 2.379q.276-.436.486-.908l.914.405q-.24.54-.555 1.038zm-.964 1.205q.183-.183.35-.378l.758.653a8 8 0 0 1-.401.432z"/>
+                        <path d="M8 1a7 7 0 1 0 4.95 11.95l.707.707A8.001 8.001 0 1 1 8 0z"/>
+                        <path d="M7.5 3a.5.5 0 0 1 .5.5v5.21l3.248 1.856a.5.5 0 0 1-.496.868l-3.5-2A.5.5 0 0 1 7 9V3.5a.5.5 0 0 1 .5-.5"/>
+                    </svg>
+                    <p>30-DAYS RETURNS</p>
+                </div>
+                <div class="card">
+                    <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-bag-check-fill" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M10.5 3.5a2.5 2.5 0 0 0-5 0V4h5zm1 0V4H15v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V4h3.5v-.5a3.5 3.5 0 1 1 7 0m-.646 5.354a.5.5 0 0 0-.708-.708L7.5 10.793 6.354 9.646a.5.5 0 1 0-.708.708l1.5 1.5a.5.5 0 0 0 .708 0z"/>
+                    </svg>
+                    <p>Quality Guaranteed</p>
+                </div>
+                <div class="card">
+                    <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chat-left-text" viewBox="0 0 16 16">
+                        <path d="M14 1a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H4.414A2 2 0 0 0 3 11.586l-2 2V2a1 1 0 0 1 1-1zM2 0a2 2 0 0 0-2 2v12.793a.5.5 0 0 0 .854.353l2.853-2.853A1 1 0 0 1 4.414 12H14a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"/>
+                        <path d="M3 3.5a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5M3 6a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9A.5.5 0 0 1 3 6m0 2.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5"/>
+                    </svg>
+                    <p>24/7 ONLINE SUPPORT</p>
+                </div>
+                </div>
+            </div>
+    
+            <div class="catogries-container d-flex justify-content-around" id="products">
+                <div class="card rounded-pill option" >
+                <a href="#our-products" class="category"  >
+                    <img class="category-img" src="https://i.pinimg.com/736x/08/ef/fc/08effc3f237b3bc39facc6c9223b69ab.jpg">
+                    <p>All</p>
+                </a>
+                </div>
+                <div class="card rounded-pill option">
+                <a href="#category1" class="category">
+                    <img class="category-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2wHVVeyPMwIUtn093vb5kB7kAnHxMTKfvtplY-9EvCA&s=10">
+                    <p>Women</p>
+                </a>
+                </div>
+                <div class="card rounded-pill option">
+                <a href="#category2"class="category" >
+                    <img class="category-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStV8i8FauRdLAzoqlBbRyXqDAItejwXz2dWEdEipqjkg&s=10">
+                    <p>Men</p>
+                </a>
+                </div>
+                <div class="card rounded-pill option" >
+                <a href="#category3" class="category">
+                    <img class="category-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoOQqGayS8-Crf1y2owB0iDXDqDZKbZ94O8bSUjhlWBg&s=10">
+                    <p>Kids</p>
+                </a>
+                </div>
+                <div class="card rounded-pill option">
+                <a href="#bestSellers" class="category">
+                    <img class="category-img" src="https://i.pinimg.com/736x/f2/9e/ff/f29efffddc350e12364973b3d5652597.jpg">
+                    <p>Best Sellers</p>
+                </a>
+                </div>
+            </div>
+             <section id="bestSellers">
+                <h1 class="text-category">Best Sellers</h1>
+                <div class="products-container">
+                    <div class="card" >
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUQFnZhaiWCUcTzZKRs75ZwktHKBjUSm_YDqVYpqDnOw&s=10" class="card-img-top " alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">olive green skirt</h5>
+                            <p>800 EGP</p>
+                            <a href="#product3" class="btn btn-primary">View more</a>
+                        </div>
+                        <h6><span class="badge badge-new">New</span></h6>
+                    </div>   
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyI9q4jTFUPgcdEWWp_1gencctOker10rB4ObAifzqdw&s=10" class="card-img-top " alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Blue jeans </h5>
+                            <p>700 EGP</p>
+                            <a href="#product4" class="btn btn-primary">View more</a>
+                            <h6> <span class="badge badge-best">Best Seller</span></h6>
+                        </div>
+                    </div>
+                    <div class="card" >
+                    <img src="https://media.maxfashion.com/i/max/C25KBYBCTGSWH405BLACKDARK-C25KBYBCTGSWH405-MXWIN25240625_01-2100.jpg?$b3-prodimg-d-prt-pdp$&$b3-quality-standard$&fmt=auto&sm=c" class="card-img-top " alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Black Hooded sweatshirt</h5>
+                        <p>500 EGP</p>
+                        <a href="#product8" class="btn btn-primary">View more</a>
+                        
+                    </div>
+                    <h6><span class="badge badge-sale">Sale 10% Off</span></h6>
+                </div>
+                </div>
+            </section>
+            <section id="our-products">
+                <h1 class="text-category">Our Products</h1>
+                <div class="products-container">
+                 <div class="card">
+                    <img src="https://shop.iravin.com/cdn/shop/files/5768093dfe8e1bea6561ce17cbbd1c1c.jpg?v=1782395052&width=1200 " class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Fuchsia crop top</h5>
+                        <p>500 EGP</p>
+                        <a href="#product1" class="btn btn-primary">View more</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiPtnkILneunROrPaOGPDmBv2xXp3kogYFFQ_K7K2kHQ&s=10" class="card-img-top " alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Light blue wide leg jeans</h5>
+                        <p>500 EGP</p>
+                        <a href="#product2" class="btn btn-primary">View more</a>
+                    </div>
+                </div>
+                <div class="card" >
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUQFnZhaiWCUcTzZKRs75ZwktHKBjUSm_YDqVYpqDnOw&s=10" class="card-img-top " alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">olive green skirt</h5>
+                        <p>800 EGP</p>
+                        <a href="#product3" class="btn btn-primary">View more</a>
+                    </div>
+                    <h6><span class="badge bg-secondary">New</span></h6>
+                </div>   
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyI9q4jTFUPgcdEWWp_1gencctOker10rB4ObAifzqdw&s=10" class="card-img-top " alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Blue jeans </h5>
+                        <p>700 EGP</p>
+                        <a href="#product4" class="btn btn-primary">View more</a>
+                        <h6> <span class="badge badge-best">Best Seller</span></h6>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://shop.iravin.com/cdn/shop/files/r206396d.jpg?v=1771290393&width=1200" class="card-img-top " class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">white shirt</h5>
+                        <p>600 EGP</p>
+                        <a href="#product5" class="btn btn-primary">View more</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://shop.iravin.com/cdn/shop/files/r213111a.jpg?v=1768934611&width=1200" class="card-img-top " class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Champagne Hooded Bomber Jacket </h5>
+                        <p>1000 EGP</p>
+                        <a href="#product6" class="btn btn-primary">View more</a>
+                    </div>
+                </div>
+                <div class="card" >
+                    <img  src="https://media.maxfashion.com/i/max/B26KGOBCTT140WHITELIGHT-B26KGOBCTT140-MXSPR26060126_07-2100.jpg?$b3-prodimg-d-prt-pdp$&$b3-quality-standard$&fmt=auto&sm=c " class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Cotton t-shirt</h5>
+                        <p>300 EGP</p>
+                        <a href="#product7" class="btn btn-primary">View more</a>
+                    </div>
+                </div>
+                <div class="card" >
+                    <img src="https://media.maxfashion.com/i/max/C25KBYBCTGSWH405BLACKDARK-C25KBYBCTGSWH405-MXWIN25240625_01-2100.jpg?$b3-prodimg-d-prt-pdp$&$b3-quality-standard$&fmt=auto&sm=c" class="card-img-top " alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Black Hooded sweatshirt</h5>
+                        <p>500 EGP</p>
+                        <a href="#product8" class="btn btn-primary">View more</a>
+                        <h6><span class="badge badge-sale">Sale 10% Off</span></h6>
+                    </div>
+                </div>
+                <div class="card">
+                    <img  src="https://media.maxfashion.com/i/max/B26KBOFSCRGSH525CREAMLIGHT-B26KBOFSCRGSH525SPRING266-MXSPR26080226_07-2100.jpg?$b3-prodimg-d-prt-pdp$&$b3-quality-standard$&fmt=auto&sm=c" class="card-img-top " alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Plain cargo shorts</h5>
+                        <p>500 EGP</p>
+                        <a href="#product9" class="btn btn-primary">View more</a>
+                    </div>
+                </div>
+            </section>
+           
+            <section  id="category1">
+                <h1 class="text-category">Women's Clothing</h1>
+                <div class="products-container ">
+                <div class="card">
+                    <img src="https://shop.iravin.com/cdn/shop/files/5768093dfe8e1bea6561ce17cbbd1c1c.jpg?v=1782395052&width=1200 " class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Fuchsia crop top</h5>
+                        <p>500 EGP</p>
+                        <a href="#product1" class="btn btn-primary">View more</a>
+                    </div>
+                </div>
+                <div class="card" >
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiPtnkILneunROrPaOGPDmBv2xXp3kogYFFQ_K7K2kHQ&s=10" class="card-img-top " alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Light blue wide leg jeans</h5>
+                        <p>500 EGP</p>
+                        <a href="#product2" class="btn btn-primary">View more</a>
+                    </div>
+                </div>
+                <div class="card" >
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUQFnZhaiWCUcTzZKRs75ZwktHKBjUSm_YDqVYpqDnOw&s=10" class="card-img-top " alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">olive green skirt</h5>
+                        <p>800 EGP</p>
+                        <a href="#product3" class="btn btn-primary">View more</a>
+                    </div>
+                    <h6><span class="badge badge-new">New</span></h6>
+                </div>
+                
+                </div>
+            </section>
+            <section id="category2">
+                <h1 class="text-category">Men's Clothing</h1>
+                <div class="products-container">
+                <div class="card" >
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyI9q4jTFUPgcdEWWp_1gencctOker10rB4ObAifzqdw&s=10" class="card-img-top " alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Blue jeans </h5>
+                        <p>700 EGP</p>
+                        <a href="#product4" class="btn btn-primary">View more</a>
+                    </div>
+                    <h6><span class="badge badge-best">Best Seller</span></h6>
+                </div>
+                <div class="card" >
+                    <img src="https://shop.iravin.com/cdn/shop/files/r206396d.jpg?v=1771290393&width=1200" class="card-img-top " class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">white shirt</h5>
+                        <p>600 EGP</p>
+                        <a href="#product5" class="btn btn-primary">View more</a>
+                    </div>
+                </div>
+                <div class="card" >
+                    <img src="https://shop.iravin.com/cdn/shop/files/r213111a.jpg?v=1768934611&width=1200" class="card-img-top " class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Champagne Hooded Bomber Jacket </h5>
+                        <p>1000 EGP</p>
+                        <a href="#product6" class="btn btn-primary">View more</a>
+                    </div>
+                </div>
+                </div>
+            </section>
+            <section  id="category3">
+                <h1 class="text-category">Kids' Clothing</h1>
+                <div class="products-container">
+                <div class="card" >
+                    <img  src="https://media.maxfashion.com/i/max/B26KGOBCTT140WHITELIGHT-B26KGOBCTT140-MXSPR26060126_07-2100.jpg?$b3-prodimg-d-prt-pdp$&$b3-quality-standard$&fmt=auto&sm=c " class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Cotton t-shirt</h5>
+                        <p>300 EGP</p>
+                        <a href="#product7" class="btn btn-primary">View more</a>
+                    </div>
+                </div>
+                <div class="card" >
+                    <img src="https://media.maxfashion.com/i/max/C25KBYBCTGSWH405BLACKDARK-C25KBYBCTGSWH405-MXWIN25240625_01-2100.jpg?$b3-prodimg-d-prt-pdp$&$b3-quality-standard$&fmt=auto&sm=c" class="card-img-top " alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Black Hooded sweatshirt</h5>
+                        <p>500 EGP</p>
+                        <a href="#product8" class="btn btn-primary">View more</a>
+                        
+                    </div>
+                    <h6><span class="badge badge-sale">Sale 10% Off</span></h6>
+                </div>
+                <div class="card">
+                    <img  src="https://media.maxfashion.com/i/max/B26KBOFSCRGSH525CREAMLIGHT-B26KBOFSCRGSH525SPRING266-MXSPR26080226_07-2100.jpg?$b3-prodimg-d-prt-pdp$&$b3-quality-standard$&fmt=auto&sm=c" class="card-img-top " alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Plain cargo shorts</h5>
+                        <p>500 EGP</p>
+                        <a href="#product9" class="btn btn-primary">View more</a>
+                    </div>
+                </div>
+                </div>
+            </section>
+            <div class="container spotlight">
+                <section class="spotlight-section" id="product1">
+                    <img  class="img-spotlight" src="https://shop.iravin.com/cdn/shop/files/5768093dfe8e1bea6561ce17cbbd1c1c.jpg?v=1782395052&width=1200" >
+                    <div>
+                    <h2>Fuchsia crop top</h2>
+                    <p class="price">Price: 500 EGP</p>
+                    <p class="available">Availability: In Stock<br>
+                    Sizes: S, M, L, XL</p>
+                    <p class="description">Description:
+                        Add a pop of color to your wardrobe with this stylish fuchsia crop top.
+                         Featuring an off-shoulder design and puff sleeves, it's perfect for brunch, parties, or a chic everyday look.
+                    </p>
+                    <h4>Features:</h4>
+                    <ul>
+                        <li>Trendy off-shoulder neckline</li>
+                        <li>Soft and stretchy material</li>
+                        <li>Elegant puff sleeves</li>
+                        <li>Easy to pair with jeans or skirts</li>
+                    </ul>
+                    <button class="btn buy-btn">Buy Now</button>
+                    </div>
+                </section>
+                <section class="spotlight-section" id="product2">
+                    <img  class="img-spotlight" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiPtnkILneunROrPaOGPDmBv2xXp3kogYFFQ_K7K2kHQ&s=10" class="card-img-top " >
+                    <div>
+                    <h2>Light Blue Wide Leg Jeans</h2>
+                    <p class="price">Price: 500 EGP</p>
+                    <p class="available">Availability: In Stock<br>
+                    Sizes: S, M, L, XL</p>
+                    <p class="description">Description:
+                        These light blue wide-leg jeans are designed for a relaxed and comfortable fit. 
+                        Made from high-quality denim, they offer a stylish silhouette that pairs well with both casual and dressy tops.
+                    </p>
+                    <h4>Features:</h4>
+                    <ul>
+                        <li>High waisted fit</li>
+                        <li>Relaxed and comfortable</li>
+                        <li>Durable denim fabric</li>
+                        <li> versatile pairing options</li>
+                    </ul>
+                    <button class="btn buy-btn">Buy Now</button>
+                    </div>
+                </section>
+                <section class="spotlight-section" id="product3">
+                    <img class="img-spotlight" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUQFnZhaiWCUcTzZKRs75ZwktHKBjUSm_YDqVYpqDnOw&s=10">
+                    <div>
+                    <h2>Olive Green Skirt</h2>
+                    <p class="price">Price: 800 EGP</p>
+                    <p class="available">Availability: In Stock<br>
+                    Sizes: S, M, L, XL</p>
+                    <p class="description">Description:
+                        Complete your outfit with this elegant olive green skirt.
+                        Its simple yet sophisticated design makes it easy to dress up or down for any occasion.
+                    </p>
+                    <h4>Features:</h4>
+                    <ul>
+                        <li>Soft comfortable fabric</li>
+                        <li>Flattering straight fit</li>
+                        <li>Versatile styling options</li>
+                        <li>Easy to pair with tops or blouses</li>
+                    </ul>
+                    <button class="btn buy-btn">Buy Now</button>
+                    </div>
+                </section>
+                <section class="spotlight-section" id="product4">
+                    <img class="img-spotlight" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyI9q4jTFUPgcdEWWp_1gencctOker10rB4ObAifzqdw&s=10">
+                    <div>
+                    <h2>Blue Jeans</h2>
+                    <p class="price">Price: 700 EGP</p>
+                    <p class="available">Availability: In Stock<br>
+                    Sizes: S, M, L, XL</p>
+                    <p class="description">Description:
+                        These classic blue jeans are a wardrobe staple. 
+                        Crafted from durable denim, they provide a comfortable fit and timeless style suitable for everyday wear.
+                    </p>
+                    <h4>Features:</h4>
+                    <ul>
+                        <li>Durable denim material</li>
+                        <li>Classic straight-leg design</li>
+                        <li>Comfortable fit for all-day wear</li>
+                        <li>Easy to pair with various shirts</li>
+                    </ul>
+                    <button class="btn buy-btn">Buy Now</button>
+                    </div>
+                </section>
+                <section class="spotlight-section" id="product5">
+                    <img class="img-spotlight" src="https://shop.iravin.com/cdn/shop/files/r206396d.jpg?v=1771290393&width=1200">
+                    <div>
+                    <h2>white shirt</h2>
+                    <p class="price">Price: 600 EGP</p>
+                    <p class="available">Availability: In Stock<br>
+                    Sizes: S, M, L, XL</p>
+                    <p class="description">Description:
+                        A wardrobe essential crafted from soft, breathable cotton. 
+                        This white shirt offers a clean and polished appearance,
+                        making it suitable for work, formal events, or casual styling.
+                    </p>        
+                    <h4>Features:</h4>
+                    <ul>
+                        <li>Soft cotton blend</li>
+                        <li>Regular fit</li>
+                        <li>Breathable and lightweight</li>
+                        <li>Versatile everyday design</li>
+                    </ul>
+                    <button class="btn buy-btn">Buy Now</button>
+                    </div>
+                </section>
+                <section class="spotlight-section" id="product6">
+                    <img class="img-spotlight" src="https://shop.iravin.com/cdn/shop/files/r213111a.jpg?v=1768934611&width=1200">
+                    <div>
+                    <h2>Champagne Hooded Bomber Jacket </h2>
+                    <p class="price">Price: 1000 EGP</p>
+                    <p class="description" >Description:
+                        Stay stylish and warm with this champagne-colored hooded bomber jacket. 
+                        Featuring a sleek design and comfortable fit, it's perfect for casual outings or layering during cooler weather.
+                    </p>
+                    <h4>Features:</h4>
+                    <ul>
+                        <li>Hooded bomber design</li>
+                        <li>Lightweight and warm</li>
+                        <li>Ribbed cuffs and hem</li>
+                        <li>Zipper closure with side pockets</li>
+                    </ul>
+                    <button class="btn buy-btn">Buy Now</button>
+                    </div>
+                </section>
+                <section class="spotlight-section"id="product7">
+                    <img class="img-spotlight" src="https://media.maxfashion.com/i/max/B26KGOBCTT140WHITELIGHT-B26KGOBCTT140-MXSPR26060126_07-2100.jpg?$b3-prodimg-d-prt-pdp$&$b3-quality-standard$&fmt=auto&sm=c">
+                    <div>
+                     <h2>Cotton t-shirt</h2>
+                    <p class="price">Price: 300 EGP</p>
+                    <p class="available">Availability: In Stock<br>
+                    Sizes: S, M, L, XL</p>
+                    <p class="description">
+                        This soft cotton t-shirt is perfect for kids' everyday wear. 
+                        Designed for comfort and durability, it features a classic fit and vibrant color that kids will love.
+                    </p>
+                    <h4>Features:</h4>
+                    <ul>
+                        <li>Soft cotton fabric</li>
+                        <li>Durable stitching</li>
+                        <li>Classic fit for comfort</li>
+                        <li>Easy to wash and maintain</li>
+                    </ul>
+                    <button class="btn buy-btn">Buy Now</button> 
+                    </div>   
+                </section>
+                <section class="spotlight-section" id="product8">
+                    <img class="img-spotlight" src="https://media.maxfashion.com/i/max/C25KBYBCTGSWH405BLACKDARK-C25KBYBCTGSWH405-MXWIN25240625_01-2100.jpg?$b3-prodimg-d-prt-pdp$&$b3-quality-standard$&fmt=auto&sm=c">
+                    <div>
+                    <h2>Black Hooded sweatshirt</h2>
+                    <p class="price">Price: 500 EGP</p>
+                    <p class="available">Availability: In Stock<br>
+                    Sizes: S, M, L, XL</p>
+                    <p class="description">
+                        Keep your kids cozy and stylish with this black hooded sweatshirt. 
+                        Made from soft, warm fabric, it features a comfortable fit and a classic design suitable for any casual occasion.
+                    </p>
+                    <h4>Features:</h4>
+                    <ul>
+                        <li>Soft fleece interior</li>
+                        <li>Hooded design for extra comfort</li>
+                        <li>Ribbed cuffs and hem</li>
+                        <li>Kangaroo front pocket</li>
+                    </ul>
+                    <button class="btn buy-btn">Buy Now</button>
+                    </div>
+                </section>
+                <section class="spotlight-section" id="product9">
+                    <img class="img-spotlight" src="https://media.maxfashion.com/i/max/B26KBOFSCRGSH525CREAMLIGHT-B26KBOFSCRGSH525SPRING266-MXSPR26080226_07-2100.jpg?$b3-prodimg-d-prt-pdp$&$b3-quality-standard$&fmt=auto&sm=c">
+                    <div>
+                    <h2>Plain cargo shorts</h2>
+                    <p class="price">Price: 500 EGP</p>
+                    <p class="available">Availability: In Stock<br>
+                    Sizes: S, M, L, XL</p>
+                    <p class="description">
+                        These plain cargo shorts are perfect for kids' active lifestyles. 
+                        Featuring multiple pockets and a comfortable fit, they are ideal for playtime and casual outings.
+                    </p>
+                    <h4>Features:</h4>
+                    <ul>
+                        <li>Durable cotton blend</li>
+                        <li>Multiple functional pockets</li>
+                        <li>Comfortable elastic waistband</li>
+                        <li>Easy to pair with t-shirts or hoodies</li>
+                    </ul>
+                    <button class="btn buy-btn">Buy Now</button>
+                    </div>
+                </section>
+            </div>
+        </main>
+        <section class="reviews-section mb-5">
+            <div class="mb-5" >
+                <h2>What Our Customers Say</h2>
+                    <div class="d-flex gap-3 reviews">
+                        <div class="feedback p-2 ">
+                            <h5>John Doe</h5>
+                            <div class="d-flex">
+                                <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                </svg>
+                                <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                </svg>
+                                <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                </svg>
+                                <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                </svg>
+                                <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                </svg>
+                            </div>
+                            <p>Great product! Highly recommend.</p>
+                        </div>
+                        <div class="feedback p-2 ">
+                            <h5>Jane Smith</h5>
+                            <div class="d-flex">
+                                <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                </svg>
+                                <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                </svg>
+                                <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                </svg>
+                                <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                </svg>
+                                <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                </svg>
+                            </div>
+                            <p>Good quality, but a bit pricey.</p>
+                        </div>
+                        <div class="feedback p-2 ">
+                            <h5>Emily Johnson</h5>
+                            <div class="d-flex">
+                                <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                </svg>
+                                <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                </svg>
+                                <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                </svg>
+                                <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                </svg>
+                                <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                                </svg>
+                            </div>
+                            <p>Fast shipping and excellent customer service.</p>
+                        </div>
+                    </div>
+            </div>
+            <div>
+                <h2>Contact Us</h2>
+                <form id="review-form">
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Full Name</label>
+                        <input type="text" class="form-control" id="name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="review" class="form-label">Message</label>
+                        <textarea class="form-control" id="review" rows="3" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </form>
+            </div>
+            <div class=" row mb-5">
+                <div class="col-8">
+                    <h2>Customer Reviews</h2>
+                    <div class="customer-review d-flex align-items-center mb-3 gap-2 p-0">
+                        <p class="m-0">FIVE</p>
+                        <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                            <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                        </svg>
+                        <div class="progress w-50">
+                            <div class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                        <p class="m-0">969</p>
+                    </div>
+                    <div class="customer-review d-flex align-items-center mb-3 gap-2 p-0">
+                        <p class="m-0">FOUR</p>
+                        <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                            <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                        </svg>
+                        <div class="progress w-50">
+                            <div class="progress-bar" role="progressbar" style="width: 75%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                        <p class="m-0">4.5k</p>
+                    </div>
+                    <div class="customer-review d-flex align-items-center mb-3 gap-2 p-0">
+                        <p class="m-0">THREE</p>
+                        <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                            <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                        </svg>
+                        <div class="progress w-50">
+                            <div class="progress-bar" role="progressbar" style="width: 15%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                        <p class="m-0">50</p>
+                    </div>
+                    <div class="customer-review d-flex align-items-center mb-3 gap-2 p-0">
+                        <p class="m-0">TWO</p>
+                        <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                            <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                        </svg>
+                        <div class="progress w-50">
+                            <div class="progress-bar" role="progressbar" style="width: 10%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                        <p class="m-0">30</p>
+                    </div>
+                    <div class="customer-review d-flex align-items-center mb-3 gap-2 p-0">
+                        <p class="m-0">ONE</p>
+                        <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                            <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                        </svg>
+                        <div class="progress w-50">
+                            <div class="progress-bar" role="progressbar" style="width: 5%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                        <p class="m-0">8</p>
+                    </div>
+                </div>
+                <div class="container col-4 d-flex flex-column justify-content-center align-items-center " id ="rating-summary">
+                    <h2>4.3</h2>
+                    <div class="d-flex">
+                        <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                            <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                        </svg>
+                        <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                            <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                        </svg>
+                        <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                            <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                        </svg>
+                        <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                            <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                        </svg>
+                        <svg class="star" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                            <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+                        </svg>
+                    </div>
+                    <h3>5k Ratings</h3>
+                </div>
+            </div>
+        </section>
+       <footer id="footer">
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h2>Elegant</h2>
+            <p>Your destination for modern and timeless fashion.</p>
+        </div>
+
+        <div class="footer-box">
+            <h4>Quick Links</h4>
+            <a href="#hero-section">Home</a>
+            <a href="#our-products">Shop</a>
+            <a href="#hero-section">About</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="footer-box">
+            <h4>Categories</h4>
+            <a href="#category1">Women</a>
+            <a href="#category2">Men</a>
+            <a href="#category3">Kids</a>
+        </div>
+
+        <div class="footer-box">
+            <h4>Get In Touch</h4>
+            <p>Elegant@Cubmart.com</p>
+            <p>+20 100 000 0000</p>
+        </div>
+    
+    </div>
+    <p class="rights center">2026 Cubmart, All rights reserved.</p>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
+  
